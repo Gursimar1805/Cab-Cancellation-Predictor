@@ -1,0 +1,176 @@
+{
+  "best_model": "Gradient Boosting",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.7517,
+      "precision": 0.1752,
+      "recall": 0.6597,
+      "f1": 0.2769,
+      "roc_auc": 0.7732,
+      "confusion_matrix": [
+        [
+          6117,
+          1944
+        ],
+        [
+          213,
+          413
+        ]
+      ],
+      "train_seconds": 16.3
+    },
+    "Decision Tree": {
+      "accuracy": 0.8363,
+      "precision": 0.1895,
+      "recall": 0.3882,
+      "f1": 0.2547,
+      "roc_auc": 0.6678,
+      "confusion_matrix": [
+        [
+          7022,
+          1039
+        ],
+        [
+          383,
+          243
+        ]
+      ],
+      "train_seconds": 0.6
+    },
+    "Random Forest": {
+      "accuracy": 0.9176,
+      "precision": 0.2384,
+      "recall": 0.0655,
+      "f1": 0.1028,
+      "roc_auc": 0.7614,
+      "confusion_matrix": [
+        [
+          7930,
+          131
+        ],
+        [
+          585,
+          41
+        ]
+      ],
+      "train_seconds": 3.5
+    },
+    "AdaBoost": {
+      "accuracy": 0.891,
+      "precision": 0.2792,
+      "recall": 0.3243,
+      "f1": 0.3001,
+      "roc_auc": 0.77,
+      "confusion_matrix": [
+        [
+          7537,
+          524
+        ],
+        [
+          423,
+          203
+        ]
+      ],
+      "train_seconds": 38.8
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.8556,
+      "precision": 0.2451,
+      "recall": 0.4824,
+      "f1": 0.3251,
+      "roc_auc": 0.7888,
+      "confusion_matrix": [
+        [
+          7131,
+          930
+        ],
+        [
+          324,
+          302
+        ]
+      ],
+      "train_seconds": 16.4
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "online_booking",
+      "importance": 0.29197
+    },
+    {
+      "feature": "distance",
+      "importance": 0.09268
+    },
+    {
+      "feature": "booking_created_month_October",
+      "importance": 0.07834
+    },
+    {
+      "feature": "from_date_month_November",
+      "importance": 0.06699
+    },
+    {
+      "feature": "traveltype_pointtopoint",
+      "importance": 0.05914
+    },
+    {
+      "feature": "time_diff",
+      "importance": 0.05059
+    },
+    {
+      "feature": "mobile_site_booking",
+      "importance": 0.0491
+    },
+    {
+      "feature": "from_date_session_Evening",
+      "importance": 0.04297
+    },
+    {
+      "feature": "from_date_session_Early Morning",
+      "importance": 0.0344
+    },
+    {
+      "feature": "from_date_month_October",
+      "importance": 0.02204
+    },
+    {
+      "feature": "booking_created_month_November",
+      "importance": 0.01874
+    },
+    {
+      "feature": "booking_created_month_May",
+      "importance": 0.01648
+    },
+    {
+      "feature": "booking_created_session_Morning",
+      "importance": 0.01584
+    },
+    {
+      "feature": "booking_created_month_August",
+      "importance": 0.01576
+    },
+    {
+      "feature": "booking_created_day_Tuesday",
+      "importance": 0.01175
+    }
+  ],
+  "snapshot": {
+    "n_rows": 43431,
+    "n_cancelled": 3132,
+    "cancellation_rate": 0.0721,
+    "date_min": "2013-01-01",
+    "date_max": "2014-08-02",
+    "n_pickup_zones": 598,
+    "rate_by_channel": {
+      "Desktop / Other": 0.0358,
+      "Online (website)": 0.1246,
+      "Mobile site": 0.1539
+    },
+    "rate_by_travel_type": {
+      "Long distance": 0.0132,
+      "Point-to-point": 0.0809,
+      "Hourly rental": 0.0445
+    }
+  },
+  "n_features": 53
+}
